@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orchids Preschools – Life Begins Here</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Ambient background blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+    <div class="blob blob-5"></div>
+  </div>
+
+  <!-- Scroll progress bar -->
+  <div id="read-progress" aria-hidden="true"></div>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <a href="#hero" class="nav-logo" aria-label="Orchids Preschools home">
+      <img src="Images/Logo.png" alt="Orchids Preschools Logo" />
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#events">Events</a></li>
+      <li><a href="#contact" class="nav-cta">Enroll Now ✨</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Toggle menu" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#activities">Activities</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#events">Events</a>
+    <a href="#contact" class="btn btn-primary">Enroll Now ✨</a>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <!-- Decorative spinning shapes -->
+    <div class="hero-shape" aria-hidden="true"></div>
+    <div class="hero-shape" aria-hidden="true"></div>
+    <div class="hero-shape" aria-hidden="true"></div>
+    <div class="hero-shape" aria-hidden="true"></div>
+
+    <!-- Left: Text -->
+    <div class="hero-text">
+      <div class="hero-badge">
+        <span class="badge-icon">🌺</span> Where Every Child Blooms
+      </div>
+      <h1 class="heading">
+        Where <span class="line-red">Little Dreams</span><br />
+        Take Their<br />
+        <span class="line-green" id="typewriter">First Flight</span><span class="typewriter">&nbsp;</span>
+      </h1>
+      <p>At Orchids Preschools, we nurture curiosity, creativity, and confidence in every child. <em>Life begins here</em> — in a safe, joyful, and inspiring learning environment built with love.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">🎓 Enroll Your Child</a>
+        <a href="#programs" class="btn btn-secondary">🔍 Explore Programs</a>
+      </div>
+      <div class="hero-trust">
+        <span class="trust-item"><span class="trust-dot td-1"></span>Trained Teachers</span>
+        <span class="trust-item"><span class="trust-dot td-2"></span>Safe Environment</span>
+        <span class="trust-item"><span class="trust-dot td-3"></span>Holistic Learning</span>
+      </div>
+    </div>
+
+    <!-- Right: Image -->
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <div class="hero-img-blob">
+          <img src="Images/image-11.png" alt="Happy children celebrating at Orchids Preschool" />
+        </div>
+        <div class="sticker sticker-1">🏆 Best Preschool</div>
+        <div class="sticker sticker-2">👩‍🏫 Expert Teachers</div>
+        <div class="sticker sticker-3">❤️ Safe &amp; Loving</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave separator -->
+  <div class="wave-sep" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" preserveAspectRatio="none" height="60">
+      <path fill="#ffffff" d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" />
+    </svg>
+  </div>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="about" id="about">
+    <div class="about-inner">
+
+      <!-- Image collage -->
+      <div class="about-collage reveal-left">
+        <div class="collage-grid">
+          <div class="collage-img span-full">
+            <img src="Images/image-2.png" alt="Colourful outdoor play area" loading="lazy" />
+          </div>
+          <div class="collage-img">
+            <img src="Images/image-1.png" alt="Vibrant classroom" loading="lazy" />
+          </div>
+          <div class="collage-img">
+            <img src="Images/image-3.png" alt="Creative activity room" loading="lazy" />
+          </div>
+        </div>
+        <div class="exp-badge" aria-label="10 plus years of excellence">
+          <strong>10+</strong>
+          Years of<br />Excellence
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="reveal-right">
+        <div class="section-tag">About Us</div>
+        <h2 class="section-title">Top Choice for <em>Children</em><br />In Your City</h2>
+        <p class="section-sub">We believe every child is born with limitless potential. Our dedicated educators, vibrant classrooms, and holistic curriculum create the perfect launchpad for your little one's journey into a lifetime of learning.</p>
+        <div class="feature-list">
+          <div class="feature-item fi-navy">
+            <div class="feature-icon">🎓</div>
+            <div>
+              <h4>Expert, Caring Teachers</h4>
+              <p>Qualified and passionate educators who nurture each child individually with warmth.</p>
+            </div>
+          </div>
+          <div class="feature-item fi-red">
+            <div class="feature-icon">🛡️</div>
+            <div>
+              <h4>Safe &amp; Clean Environment</h4>
+              <p>A hygienic, child-proofed space where kids can explore freely and safely every day.</p>
+            </div>
+          </div>
+          <div class="feature-item fi-green">
+            <div class="feature-icon">📚</div>
+            <div>
+              <h4>Holistic Learning Curriculum</h4>
+              <p>Blending play-based learning with foundational academics for all-round growth.</p>
+            </div>
+          </div>
+          <div class="feature-item fi-orange">
+            <div class="feature-icon">🖥️</div>
+            <div>
+              <h4>E-Learning &amp; Digital Tools</h4>
+              <p>Modern learning aids to make education fun, interactive, and future-ready.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Wave separator -->
+  <div class="wave-sep" aria-hidden="true">
+    <svg viewBox="0 0 1440 70" preserveAspectRatio="none" height="70">
+      <defs>
+        <linearGradient id="wg1" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#F2F4FF" />
+          <stop offset="50%" stop-color="#FFF0F3" />
+          <stop offset="100%" stop-color="#F0FBF0" />
+        </linearGradient>
+      </defs>
+      <path fill="url(#wg1)" d="M0,35 C480,70 960,0 1440,35 L1440,70 L0,70 Z" />
+    </svg>
+  </div>
+
+  <!-- ═══ PROGRAMS ═══ -->
+  <section class="programs" id="programs">
+    <div class="programs-header reveal">
+      <div class="section-tag">Our Programs</div>
+      <h2 class="section-title">We Meet Kids At Their Level<br /><em>Regardless of Their Age</em></h2>
+      <p class="section-sub">Age-appropriate, play-based programs designed to spark curiosity and build strong foundations for every stage of early childhood.</p>
+    </div>
+    <div class="programs-grid">
+      <div class="program-card card-navy reveal">
+        <div class="program-img">
+          <img src="Images/image-1.png" alt="Playgroup classroom" loading="lazy" />
+          <div class="program-img-overlay">🌱</div>
+          <span class="program-tag">🌱 Playgroup</span>
+        </div>
+        <div class="program-body">
+          <h3>Playgroup</h3>
+          <p>A gentle introduction to group learning through songs, stories, sensory play, and new friendships.</p>
+          <div class="program-footer">
+            <span class="program-age age-navy">👶 1.5 – 2.5 Years</span>
+            <a href="#contact" class="learn-more-link">Learn More →</a>
+          </div>
+        </div>
+      </div>
+      <div class="program-card card-red reveal">
+        <div class="program-img">
+          <img src="Images/image-3.png" alt="Nursery activity room" loading="lazy" />
+          <div class="program-img-overlay">🌸</div>
+          <span class="program-tag">🌸 Nursery</span>
+        </div>
+        <div class="program-body">
+          <h3>Nursery</h3>
+          <p>Developing language, motor skills, and creativity through structured play, art, and exploration.</p>
+          <div class="program-footer">
+            <span class="program-age age-red">👦 2.5 – 3.5 Years</span>
+            <a href="#contact" class="learn-more-link">Learn More →</a>
+          </div>
+        </div>
+      </div>
+      <div class="program-card card-green reveal">
+        <div class="program-img">
+          <img src="Images/image-5.png" alt="Kindergarten alphabet pathway" loading="lazy" />
+          <div class="program-img-overlay">📖</div>
+          <span class="program-tag">📖 KG</span>
+        </div>
+        <div class="program-body">
+          <h3>Kindergarten (LKG &amp; UKG)</h3>
+          <p>Pre-primary education with phonics, numbers, art, and all-round development for school readiness.</p>
+          <div class="program-footer">
+            <span class="program-age age-green">🧒 3.5 – 5.5 Years</span>
+            <a href="#contact" class="learn-more-link">Learn More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ STATS ═══ -->
+  <section class="stats" id="stats-section">
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <span class="stat-icon">👩‍🏫</span>
+        <div class="stat-number" data-target="25" data-suffix="+">0+</div>
+        <div class="stat-label">Expert Teachers</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon">🎒</span>
+        <div class="stat-number" data-target="500" data-suffix="+">0+</div>
+        <div class="stat-label">Happy Children</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon">🏆</span>
+        <div class="stat-number" data-target="10" data-suffix="+">0+</div>
+        <div class="stat-label">Years of Excellence</div>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-icon">🎉</span>
+        <div class="stat-number" data-target="50" data-suffix="+">0+</div>
+        <div class="stat-label">Annual Events</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ ACTIVITIES ═══ -->
+  <section class="activities" id="activities">
+    <div class="activities-inner">
+      <!-- Image grid -->
+      <div class="act-img-grid reveal-left">
+        <div class="act-img" data-emoji="🎭">
+          <img src="Images/image-7.png" alt="Stage performance" loading="lazy" />
+        </div>
+        <div class="act-img" data-emoji="🎢">
+          <img src="Images/image-8.png" alt="Outdoor swing play" loading="lazy" />
+        </div>
+        <div class="act-img" data-emoji="🎨">
+          <img src="Images/image-9.png" alt="Creative project" loading="lazy" />
+        </div>
+        <div class="act-img" data-emoji="🌈">
+          <img src="Images/image-6.png" alt="Christmas celebration" loading="lazy" />
+        </div>
+      </div>
+      <!-- Text -->
+      <div class="reveal-right">
+        <div class="section-tag">Activities</div>
+        <h2 class="section-title">Reading, Cultural<br />&amp; <em>Creative Activities</em></h2>
+        <p class="section-sub">From stage performances to creative projects, our activity-rich curriculum ensures every child discovers their unique talent, builds confidence, and finds joy in learning.</p>
+        <div class="activity-cards">
+          <div class="act-card ac-navy">
+            <span class="act-card-icon">📚</span>
+            <h4>Early Learning</h4>
+            <p>Phonics, numbers &amp; reading</p>
+          </div>
+          <div class="act-card ac-red">
+            <span class="act-card-icon">🎨</span>
+            <h4>Arts &amp; Crafts</h4>
+            <p>Creative expression daily</p>
+          </div>
+          <div class="act-card ac-green">
+            <span class="act-card-icon">🎵</span>
+            <h4>Music &amp; Dance</h4>
+            <p>Songs, rhymes &amp; rhythm</p>
+          </div>
+          <div class="act-card ac-yellow">
+            <span class="act-card-icon">🧩</span>
+            <h4>Brain Train</h4>
+            <p>Puzzles &amp; logic games</p>
+          </div>
+        </div>
+        <br />
+        <a href="#contact" class="btn btn-primary" style="display:inline-flex;">🎯 Join an Activity</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ GALLERY ═══ -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-header reveal">
+      <div class="section-tag">Gallery</div>
+      <h2 class="section-title">A Glimpse Into<br /><em>Our Joyful World</em></h2>
+      <p class="section-sub">Every corner of Orchids Preschools is designed to inspire wonder, creativity, and the pure joy of childhood.</p>
+    </div>
+    <!-- Filter tabs -->
+    <div class="gallery-filter" role="group" aria-label="Gallery filter">
+      <button class="filter-btn active" data-filter="all">✨ All</button>
+      <button class="filter-btn" data-filter="classroom">🏫 Classrooms</button>
+      <button class="filter-btn" data-filter="celebration">🎉 Celebrations</button>
+      <button class="filter-btn" data-filter="activity">🎨 Activities</button>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item tall reveal" data-category="classroom"
+        onclick="openLightbox('Images/image-4.png','School Entrance – Orchids Preschools')">
+        <img src="Images/image-4.png" alt="School entrance" loading="lazy" />
+        <div class="g-overlay"><span class="g-emoji">🏫</span><span>School Entrance</span></div>
+      </div>
+      <div class="g-item reveal" data-category="classroom"
+        onclick="openLightbox('Images/image-2.png','Outdoor Play Area')">
+        <img src="Images/image-2.png" alt="Outdoor play area" loading="lazy" />
+        <div class="g-overlay"><span class="g-emoji">🎠</span><span>Outdoor Play Area</span></div>
+      </div>
+      <div class="g-item reveal" data-category="celebration"
+        onclick="openLightbox('Images/image-6.png','Christmas Celebration')">
+        <img src="Images/image-6.png" alt="Christmas celebration" loading="lazy" />
+        <div class="g-overlay"><span class="g-emoji">🎄</span><span>Christmas Celebration</span></div>
+      </div>
+      <div class="g-item reveal" data-category="activity"
+        onclick="openLightbox('Images/image-7.png','Annual Day Performance')">
+        <img src="Images/image-7.png" alt="Stage performance" loading="lazy" />
+        <div class="g-overlay"><span class="g-emoji">🎭</span><span>Annual Day Show</span></div>
+      </div>
+      <div class="g-item wide reveal" data-category="celebration"
+        onclick="openLightbox('Images/image-11.png','Holi Celebrations')">
+        <img src="Images/image-11.png" alt="Holi festival" loading="lazy" />
+        <div class="g-overlay"><span class="g-emoji">🌈</span><span>Holi Celebrations</span></div>
+      </div>
+      <div class="g-item reveal" data-category="classroom"
+        onclick="openLightbox('Images/image-5.png','Alphabet Pathway')">
+        <img src="Images/image-5.png" alt="Alphabet pathway" loading="lazy" />
+        <div class="g-overlay"><span class="g-emoji">🔤</span><span>Alphabet Pathway</span></div>
+      </div>
+      <div class="g-item reveal" data-category="activity"
+        onclick="openLightbox('Images/image-8.png','Outdoor Swing Fun')">
+        <img src="Images/image-8.png" alt="Swing play" loading="lazy" />
+        <div class="g-overlay"><span class="g-emoji">🎢</span><span>Outdoor Fun</span></div>
+      </div>
+      <div class="g-item reveal" data-category="celebration"
+        onclick="openLightbox('Images/image-13.png','Friendship Day')">
+        <img src="Images/image-13.png" alt="Friendship Day" loading="lazy" />
+        <div class="g-overlay"><span class="g-emoji">🤝</span><span>Friendship Day</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EVENTS ═══ -->
+  <section class="events" id="events">
+    <div class="events-header reveal">
+      <div class="section-tag">Events &amp; Celebrations</div>
+      <h2 class="section-title">Creating <em>Memories</em><br />That Last a Lifetime</h2>
+      <p class="section-sub">We celebrate every occasion — big and small — to make childhood truly magical and every school day an adventure.</p>
+    </div>
+    <div class="events-grid">
+      <div class="event-card reveal">
+        <div class="event-img">
+          <div class="event-ribbon er-celebration"></div>
+          <img src="Images/image-6.png" alt="Christmas festival" loading="lazy" />
+        </div>
+        <div class="event-body">
+          <span class="event-badge eb-celebration">🎄 Celebration</span>
+          <h3>Christmas Festival</h3>
+          <p>Spreading joy with carols, crafts, and the warm magic of the holiday season.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-img">
+          <div class="event-ribbon er-festival"></div>
+          <img src="Images/image-12.png" alt="Friendship Day" loading="lazy" />
+        </div>
+        <div class="event-body">
+          <span class="event-badge eb-festival">🤝 Festival</span>
+          <h3>Friendship Day</h3>
+          <p>Celebrating bonds of friendship, kindness, and togetherness among our little ones.</p>
+        </div>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-img">
+          <div class="event-ribbon er-performance"></div>
+          <img src="Images/image-7.png" alt="Annual Day" loading="lazy" />
+        </div>
+        <div class="event-body">
+          <span class="event-badge eb-performance">🎭 Performance</span>
+          <h3>Annual Day Show</h3>
+          <p>Our little stars shine bright on stage with outstanding performances and achievements.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="testimonials" id="testimonials">
+    <div class="testimonials-header reveal">
+      <div class="section-tag">Testimonials</div>
+      <h2 class="section-title">Parents' Words Are the<br />Key to <em>Happy Kids</em></h2>
+      <p class="section-sub">Hear from the families who've trusted us with their most precious little ones.</p>
+    </div>
+    <div class="testi-track-wrapper">
+      <div class="testi-track">
+        <div class="testi-card tc-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"My daughter absolutely loves going to Orchids every morning. The teachers are so warm and caring — it truly feels like a second home for her!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👩</div>
+            <div><div class="testi-name">Priya Sharma</div><div class="testi-role">Parent of Nursery student</div></div>
+          </div>
+        </div>
+        <div class="testi-card tc-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The alphabet pathway, colourful classrooms, and outdoor play areas are truly impressive. My son's confidence has grown so much here!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👨</div>
+            <div><div class="testi-name">Rajesh Kumar</div><div class="testi-role">Parent of LKG student</div></div>
+          </div>
+        </div>
+        <div class="testi-card tc-3">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The annual day performance blew us away! Our shy little girl performed on stage — something we never imagined possible. Thank you, Orchids!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👩</div>
+            <div><div class="testi-name">Meena Reddy</div><div class="testi-role">Parent of UKG student</div></div>
+          </div>
+        </div>
+        <div class="testi-card tc-4">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Safe, clean, and so much fun! The teachers genuinely care about every child's development. Best decision we ever made for our son."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👨</div>
+            <div><div class="testi-name">Arjun Nair</div><div class="testi-role">Parent of Playgroup student</div></div>
+          </div>
+        </div>
+        <div class="testi-card tc-5">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The way they celebrate every festival — Holi, Christmas, Friendship Day — makes learning so joyful. My kids look forward to every single day!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👩</div>
+            <div><div class="testi-name">Sunita Patel</div><div class="testi-role">Parent of twins</div></div>
+          </div>
+        </div>
+        <!-- Duplicate set for infinite scroll -->
+        <div class="testi-card tc-1">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"My daughter absolutely loves going to Orchids every morning. The teachers are so warm and caring — it truly feels like a second home for her!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👩</div>
+            <div><div class="testi-name">Priya Sharma</div><div class="testi-role">Parent of Nursery student</div></div>
+          </div>
+        </div>
+        <div class="testi-card tc-2">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The alphabet pathway, colourful classrooms, and outdoor play areas are truly impressive. My son's confidence has grown so much here!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👨</div>
+            <div><div class="testi-name">Rajesh Kumar</div><div class="testi-role">Parent of LKG student</div></div>
+          </div>
+        </div>
+        <div class="testi-card tc-3">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The annual day performance blew us away! Our shy little girl performed on stage — something we never imagined possible. Thank you, Orchids!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👩</div>
+            <div><div class="testi-name">Meena Reddy</div><div class="testi-role">Parent of UKG student</div></div>
+          </div>
+        </div>
+        <div class="testi-card tc-4">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Safe, clean, and so much fun! The teachers genuinely care about every child's development. Best decision we ever made for our son."</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👨</div>
+            <div><div class="testi-name">Arjun Nair</div><div class="testi-role">Parent of Playgroup student</div></div>
+          </div>
+        </div>
+        <div class="testi-card tc-5">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"The way they celebrate every festival — Holi, Christmas, Friendship Day — makes learning so joyful. My kids look forward to every single day!"</p>
+          <div class="testi-author">
+            <div class="testi-avatar">👩</div>
+            <div><div class="testi-name">Sunita Patel</div><div class="testi-role">Parent of twins</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA ═══ -->
+  <section class="cta-section" id="contact">
+    <span class="cta-star" aria-hidden="true">⭐</span>
+    <span class="cta-star" aria-hidden="true">🌟</span>
+    <span class="cta-star" aria-hidden="true">✨</span>
+    <span class="cta-star" aria-hidden="true">🌸</span>
+    <span class="cta-star" aria-hidden="true">🎀</span>
+    <span class="cta-star" aria-hidden="true">🌺</span>
+    <div class="cta-inner">
+      <h2>Come And Be Part Of<br />Our Latest Session! 🎓</h2>
+      <p>Limited seats available. Enroll your child today and give them the gift of a wonderful, joyful beginning — because life truly begins here.</p>
+      <div class="cta-form">
+        <input type="text" id="enrollInput" class="cta-input" placeholder="Your child's name..." aria-label="Child's name for enrollment" />
+        <button class="btn btn-yellow" onclick="handleEnroll(this)" type="button">Enroll Now 🎓</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="Images/Logo.png" alt="Orchids Preschools" />
+          <div class="footer-tagline">🌺 Life begins here</div>
+          <p>Nurturing curious minds and joyful hearts since 2014. We believe every child is a star waiting to shine — and we're here to light the way.</p>
+          <div class="social-row">
+            <div class="social-btn" title="Facebook" role="button" tabindex="0">📘</div>
+            <div class="social-btn" title="Instagram" role="button" tabindex="0">📸</div>
+            <div class="social-btn" title="YouTube" role="button" tabindex="0">▶️</div>
+            <div class="social-btn" title="WhatsApp" role="button" tabindex="0">💬</div>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#about">→ About Us</a></li>
+            <li><a href="#programs">→ Programs</a></li>
+            <li><a href="#activities">→ Activities</a></li>
+            <li><a href="#gallery">→ Gallery</a></li>
+            <li><a href="#events">→ Events</a></li>
+            <li><a href="#contact">→ Enroll Now</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Programs</h4>
+          <ul class="footer-links">
+            <li><a href="#programs">→ Playgroup</a></li>
+            <li><a href="#programs">→ Nursery</a></li>
+            <li><a href="#programs">→ LKG</a></li>
+            <li><a href="#programs">→ UKG</a></li>
+            <li><a href="#activities">→ After School</a></li>
+            <li><a href="#contact">→ Schedule a Visit</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul class="footer-contact">
+            <li><span class="fc-icon">📍</span><span>Orchids Preschools,<br />Your City, State – 500000</span></li>
+            <li><span class="fc-icon">📞</span><span>+91 98765 43210</span></li>
+            <li><span class="fc-icon">✉️</span><span>hello@orchidspreschool.in</span></li>
+            <li><span class="fc-icon">🕐</span><span>Mon – Sat: 8:00 AM – 1:00 PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Orchids Preschools. All rights reserved. | Life begins here 🌺</span>
+        <span>Made with ❤️ for little learners</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+    <span class="lb-close" id="lbClose" title="Close" aria-label="Close lightbox">×</span>
+    <img class="lb-img" id="lbImg" src="" alt="" />
+    <div class="lb-caption" id="lbCaption"></div>
+  </div>
+
+  <!-- Back to top -->
+  <div id="back-top" title="Back to top" role="button" tabindex="0" aria-label="Back to top">↑</div>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
